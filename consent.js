@@ -1,6 +1,6 @@
 /* Visitor counting for ikotrinity.com. Google Analytics loads only after a visitor accepts. */
 (function(){
-  var ID="";               /* Google Analytics code, starts with G- */
+  var ID="G-1MVMW64HQN";             /* Google Analytics code, starts with G- */
   if(!/^G-[A-Z0-9]+$/.test(ID)) return;
   var KEY="iko-analytics", off="ga-disable-"+ID;
   function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
