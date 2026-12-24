@@ -507,3 +507,10 @@ footer .credit{max-width:1240px;margin:8px auto 0;font-size:12px;letter-spacing:
 .privacy h2{font-family:var(--serif);font-weight:500;font-size:clamp(24px,2.2vw,30px);color:var(--lt);margin:1.5em 0 .4em;text-align:left}
 .privacy p{margin:0 0 1em}.privacy a{text-decoration:underline;text-underline-offset:4px}
 .privacy button{min-height:44px;padding:0 20px;font:500 14px var(--sans);color:var(--lt);background:transparent;border:1px solid var(--lt);cursor:pointer}
+
+/* round 50: links to the founder's own site */
+.aboutpage .founder .kicker a.fname{color:inherit;text-decoration:none}
+.aboutpage .founder p.flink:not(.kicker):not(.ftitle):not(.fquote):not(.fcredit){font-family:var(--cap);font-size:15px;letter-spacing:.1em;line-height:1.4;margin:-6px 0 22px}
+.aboutpage .founder p.flink a{color:var(--lt);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.aboutpage .founder p.flink a:hover{opacity:.8}
+footer .cols a.fweb{color:inherit;text-decoration:none}footer .cols a.fweb:hover{color:var(--lt)}
