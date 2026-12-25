@@ -557,3 +557,7 @@ footer .fsign a{color:var(--lt);text-decoration:none}
 footer .fsign a:hover{opacity:.8}
 footer .fsign .fmark{display:inline-block;margin-left:.15em;font-size:.72em;vertical-align:.3em}
 footer .fsign+.legal{margin-top:18px}
+
+/* round 56: thin drawn arrow in place of the arrow character */
+.fmark{display:inline-block!important;font-size:inherit!important;vertical-align:baseline!important;margin-left:.22em!important;line-height:0}
+.fmark svg{display:inline-block;width:.42em;height:.42em;vertical-align:.52em;overflow:visible}
