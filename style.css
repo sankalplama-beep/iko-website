@@ -550,3 +550,10 @@ html.lb-on,html.lb-on body{overflow:hidden}
 .svc-side .steps div:nth-child(n+3){border-top:1px solid var(--line);padding-top:26px}
 .svc-side .links{margin-top:28px}
 }
+
+/* round 55: footer sign-off, IKO Trinity left, Sankalp Lama with link mark right */
+footer .fsign{max-width:1240px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.2;color:var(--lt)}
+footer .fsign a{color:var(--lt);text-decoration:none}
+footer .fsign a:hover{opacity:.8}
+footer .fsign .fmark{display:inline-block;margin-left:.15em;font-size:.72em;vertical-align:.3em}
+footer .fsign+.legal{margin-top:18px}
