@@ -561,3 +561,11 @@ footer .fsign+.legal{margin-top:18px}
 /* round 56: thin drawn arrow in place of the arrow character */
 .fmark{display:inline-block!important;font-size:inherit!important;vertical-align:baseline!important;margin-left:.22em!important;line-height:0}
 .fmark svg{display:inline-block;width:.42em;height:.42em;vertical-align:.52em;overflow:visible}
+
+/* round 57: the name pair floats as a slim bar at the bottom of every page */
+footer .fsign{position:fixed;left:0;right:0;bottom:0;z-index:40;max-width:none;margin:0;padding:11px clamp(16px,3vw,40px) calc(11px + env(safe-area-inset-bottom));border-top:1px solid rgba(255,255,255,.1);background:rgba(12,12,12,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:clamp(17px,1.4vw,20px);line-height:1.2}
+footer .fsign+.legal{margin-top:34px}
+body{padding-bottom:calc(46px + env(safe-area-inset-bottom))}
+.consent{bottom:calc(62px + env(safe-area-inset-bottom))}
+.preview{bottom:58px}
+html.lb-on footer .fsign{display:none}
