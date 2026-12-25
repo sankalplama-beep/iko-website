@@ -569,3 +569,10 @@ body{padding-bottom:calc(46px + env(safe-area-inset-bottom))}
 .consent{bottom:calc(62px + env(safe-area-inset-bottom))}
 .preview{bottom:58px}
 html.lb-on footer .fsign{display:none}
+
+/* round 58: floating bar as a hairline with small tracked caps, like sankalplama.com */
+footer .fsign{padding:0 clamp(16px,3vw,40px) env(safe-area-inset-bottom);height:calc(38px + env(safe-area-inset-bottom));align-items:center;border-top:1px solid rgba(241,237,230,.28);background:linear-gradient(rgba(13,13,13,.35),rgba(13,13,13,.6));-webkit-backdrop-filter:none;backdrop-filter:none;font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.24em;text-transform:uppercase;line-height:1}
+footer .fsign>span:first-child::before{content:"";display:inline-block;width:22px;height:1px;background:currentColor;vertical-align:.32em;margin-right:12px}
+footer .fsign .fmark{margin-left:.6em!important}
+footer .fsign .fmark svg{width:8px;height:8px;vertical-align:.05em}
+body{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
