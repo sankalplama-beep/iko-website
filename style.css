@@ -536,3 +536,17 @@ html.lb-on,html.lb-on body{overflow:hidden}
 /* round 53: link mark beside the founder name */
 .aboutpage .founder .kicker a.fname .fmark{display:inline-block;margin-left:.3em;font-size:.72em;vertical-align:.32em;letter-spacing:0;opacity:.9}
 .aboutpage .founder .kicker a.fname:hover .fmark{opacity:1}
+
+/* round 54: services, each photo with its text beside it on desktop */
+@media(min-width:901px){
+.svc-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:start}
+.svcpage .svc-split>.pc-img{margin:0;max-width:none}
+.svc-side .prices,.svc-side .prices.c3{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+.svc-side .prices>div:last-child:nth-child(odd){grid-column:1/-1}
+.svc-side .pc-intro{margin-top:0}
+.svc-side .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:8px}
+.svc-side .steps div{padding:4px 22px 26px}
+.svc-side .steps div:nth-child(odd){padding-left:0;border-left:0}
+.svc-side .steps div:nth-child(n+3){border-top:1px solid var(--line);padding-top:26px}
+.svc-side .links{margin-top:28px}
+}
