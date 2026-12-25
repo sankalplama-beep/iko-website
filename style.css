@@ -518,3 +518,17 @@ footer .cols a.fweb{color:inherit;text-decoration:none}footer .cols a.fweb:hover
 .reel .tile.tall .tf{aspect-ratio:3/2;display:flex;justify-content:center;align-items:center;background:transparent}
 .reel .tile.tall .tf img{width:auto!important;height:100%!important;max-width:100%!important;aspect-ratio:var(--ar)!important;object-fit:contain!important}
 @media(max-width:760px){.reel .tile.tall .tf{aspect-ratio:5/4}}
+
+/* round 52: tap a project photo to see it large */
+main figure img{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:1000;background:rgba(8,8,8,.97);display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}
+html.lb-on,html.lb-on body{overflow:hidden}
+.lb img{display:block;max-width:94vw;max-height:86vh;width:auto;height:auto;object-fit:contain;cursor:default}
+.lb button{position:absolute;background:none;border:0;color:#f1ede6;font-family:var(--cap);font-size:28px;line-height:1;padding:18px 20px;cursor:pointer;opacity:.85}
+.lb button:hover,.lb button:focus-visible{opacity:1}
+.lb-x{top:8px;right:8px;font-size:38px!important}
+.lb-p{left:4px;top:50%;transform:translateY(-50%)}
+.lb-n{right:4px;top:50%;transform:translateY(-50%)}
+.lb-c{position:absolute;bottom:14px;left:0;right:0;text-align:center;margin:0;font-family:var(--cap);font-size:13px;letter-spacing:.24em;color:#f1ede6;opacity:.8}
+@media(max-width:760px){.lb img{max-width:100vw;max-height:80vh}.lb-p,.lb-n{top:auto;bottom:2px;transform:none}.lb-c{bottom:22px}}
