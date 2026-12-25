@@ -576,3 +576,14 @@ footer .fsign>span:first-child::before{content:"";display:inline-block;width:22p
 footer .fsign .fmark{margin-left:.6em!important}
 footer .fsign .fmark svg{width:8px;height:8px;vertical-align:.05em}
 body{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+
+/* round 59: hero with seven slides */
+@keyframes heroFade7{0%{opacity:0}2.1%{opacity:1}10.4%{opacity:1}12.9%{opacity:0}100%{opacity:0}}
+@keyframes heroDrift7{0%{transform:scale(1)}12.9%{transform:scale(1.05)}100%{transform:scale(1.05)}}
+.reel-hero.n7 .slide,.reel-hero.n7 .lines span{animation-name:heroFade7}
+.reel-hero.n7 .slide img{animation-name:heroDrift7}
+
+/* round 60: floating bar softer and see-through */
+footer .fsign{color:rgba(241,237,230,.62);border-top-color:rgba(241,237,230,.14);background:linear-gradient(rgba(13,13,13,.08),rgba(13,13,13,.32));-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+footer .fsign a{color:rgba(241,237,230,.62)}
+footer .fsign a:hover{color:rgba(241,237,230,.95);opacity:1}
